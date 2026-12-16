@@ -1,5 +1,25 @@
 {
   "name": "express",
   "installCommand": "npm ci",
-  "buildCommand": "npm run --if-present build"
+  "buildCommand": "npm run --if-present build",
+"regionFunction": {
+    // 实例规格：填写平台支持、且当前套餐允许的规格。
+    // 例如 2C4G；去除首尾空白，保留大小写。
+    // 最终映射为 FC conf.jsonc 中的 spec。
+    "instanceType": "1C2G",
+
+    // 最小实例数：填写大于等于 0 的整数。
+    // 显式填写 0 会保留；平台是否允许由后端检查。
+    "minInstances": 0,
+
+    // 单实例并发数：填写大于等于 1 的整数。
+    // 应根据应用承载能力和套餐限制设置。
+    "concurrency": 10,
+
+    // 请求超时时间，单位为秒：填写 1-86400 的整数。
+    "timeout": 600,
+
+    // 实例闲置超时时间，单位为秒：填写 300-3600 的整数。
+    "idleTimeout": 600
+  }
 }
