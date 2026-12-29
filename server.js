@@ -34,8 +34,8 @@ app.get('/api/error-demo', asyncHandler(async () => {
 // ---------------------------------------------------------------------------
 // RDS Supabase 读写路由（supabase-js SDK / Data API 通道）
 // ---------------------------------------------------------------------------
-const supabaseUrl = process.env.Q41U_SUPABASE_URL_INTERNAL;
-const supabaseKey = process.env.Q41U_SUPABASE_ANON_KEY;
+const supabaseUrl = process.env.JC01_SUPABASE_URL_INTERNAL;
+const supabaseKey = process.env.JC01_SUPABASE_ANON_KEY;
 const supabase = supabaseUrl && supabaseKey
   ? createClient(supabaseUrl, supabaseKey, { auth: { persistSession: false, autoRefreshToken: false } })
   : null;
